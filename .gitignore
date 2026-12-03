@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+/tmp/
+/inputs/
+/dist/
+/PS2-Missing-Translations.json
+*.iso
+*.chd
