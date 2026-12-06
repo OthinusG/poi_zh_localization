@@ -11188,7 +11188,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［比呂乃］",
       "jp": "あれ、今日は美緒は？",
-      "zh": "",
+      "zh": "咦，今天美绪呢？",
       "capacity_bytes": 20,
       "source_sha256": "b6c8dc52de422af3f43747f0d014490aa4ee6b8745cde9d9afb13b742c934257"
     },
@@ -11198,7 +11198,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［早苗］",
       "jp": "フッフッフ。あの子ね～#とうぶん昼は付き合ってくれないわよ",
-      "zh": "",
+      "zh": "哼哼哼。那孩子呀～#近期中午都不会陪我们吃咯。",
       "capacity_bytes": 58,
       "source_sha256": "63d5fdaceee078f6db0395a4bfb2df4a9d26f96a661a59762ac2d314d53a4f71"
     },
@@ -11208,7 +11208,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［比呂乃］",
       "jp": "何よ、ソレェ？",
-      "zh": "",
+      "zh": "啥呀，那是？",
       "capacity_bytes": 14,
       "source_sha256": "c657b5e886e267fb93009c143524cc3911a1577e7d9c8145b3d06581c5b15851"
     },
@@ -11218,7 +11218,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［早苗］",
       "jp": "彼氏できたのよ、カ・レ・シ。ね～江連？",
-      "zh": "",
+      "zh": "交到男朋友了哦，男·朋·友。呐～江涟？",
       "capacity_bytes": 38,
       "source_sha256": "cd35c9ef2ee8be3dcab164cb027efc33cc3dc0d6eba4f7a8e7e2d42aa700a7dd"
     },
@@ -11228,7 +11228,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［エレン］",
       "jp": "何だか、そういうことみたいね",
-      "zh": "",
+      "zh": "似乎是有这么回事呢。",
       "capacity_bytes": 28,
       "source_sha256": "e4c5353ec7b6cac8a7fd4252b58068de9cc6e7f7fe91b89eb71be2d2cc43c330",
       "reference_zh": "“好像是有这么回事。”"
@@ -11239,7 +11239,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［比呂乃］",
       "jp": "うそ!!　誰よ誰よ!?",
-      "zh": "",
+      "zh": "不会吧！是谁！？",
       "capacity_bytes": 18,
       "source_sha256": "4bd1e2f7c42f4a70325276f722cdda0154e2b4528125fd120994c4c6891cdfba"
     },
@@ -11249,7 +11249,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［エレン］",
       "jp": "なんと、わたしのアニキなのよね、これが",
-      "zh": "",
+      "zh": "说起来，竟然是我哥呢。",
       "capacity_bytes": 38,
       "source_sha256": "d7769aa5976ffb505667bfb66554e27604bd8074267c4a090a9a6a866c6c9016",
       "reference_zh": "“是我哥，没想到吧。”"
@@ -11260,7 +11260,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［比呂乃］",
       "jp": "え～!?あの、早苗のクラスの？",
-      "zh": "",
+      "zh": "诶～！？那个，早苗班上的？",
       "capacity_bytes": 28,
       "source_sha256": "ed84d249dae344969c1463b4519beec8007fae19197e1307c504559c01898584",
       "reference_zh": "“什么？！#　那个，早苗班上的？”"
@@ -11271,7 +11271,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［早苗］",
       "jp": "そ。あの妙にボサーッとした奴",
-      "zh": "",
+      "zh": "对。就是那个总爱发呆的家伙。",
       "capacity_bytes": 28,
       "source_sha256": "14a9fd84ce9626f29fa0bb24b2e58082e3714e7e37856833f1019006c8b07aff"
     },
@@ -11281,7 +11281,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［エレン］",
       "jp": "ちょっと、ヒトサマの兄貴を捕まえて#その言いぐさは何よ？",
-      "zh": "",
+      "zh": "喂，当着别人面这么说人家哥哥，#你这是什么话呀？",
       "capacity_bytes": 56,
       "source_sha256": "6a9875ef5eb6f072cbc8a747dd3403767b5cc98331728295b52fa53c09304090"
     },
@@ -11291,7 +11291,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［比呂乃］",
       "jp": "そぉよぉ。江漣の兄さん、結構いいじゃん#なんかナイーブな感じで",
-      "zh": "",
+      "zh": "就是呀。江涟的哥哥挺不错的嘛，#有种很纯真的感觉。",
       "capacity_bytes": 62,
       "source_sha256": "e64a5e0b75cdc98361485bf663bd78770bf7a0ef0c4fbcdb90cd720fe28cbc3c"
     },
@@ -11301,7 +11301,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［早苗］",
       "jp": "ナイーブねぇ……",
-      "zh": "",
+      "zh": "纯真啊……",
       "capacity_bytes": 16,
       "source_sha256": "17dd59d399bd20dd5752e269887ca08faf27bfd117147df657ee02aafaa2aa69"
     },
@@ -11311,7 +11311,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［早苗］",
       "jp": "っつうか、未だに時差ボケが#直ってないって感じよね",
-      "zh": "",
+      "zh": "倒不如说，感觉他到现在#都还没倒过时差来呢。",
       "capacity_bytes": 50,
       "source_sha256": "54cf515759089196c559088b305b1dbd76de9eda3abf69371d5097b5bc4c9dd0",
       "reference_zh": "“我感觉他到现在都还没把时差倒过来。”"
@@ -11322,7 +11322,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［比呂乃］",
       "jp": "あたしてっきり#早苗が狙ってるんだとばっかり思ってた",
-      "zh": "",
+      "zh": "我还一直以为，#是早苗你瞄上他了呢。",
       "capacity_bytes": 52,
       "source_sha256": "219af4f964c4c6200c299fd9530b0c55b0fb29278f528408acca4af57d477a09"
     },
@@ -11332,7 +11332,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［早苗］",
       "jp": "……怒るわよ",
-      "zh": "",
+      "zh": "……会生气哦",
       "capacity_bytes": 12,
       "source_sha256": "88b5918680b7124e210d2a343e6e0f55f27df315bdfc39c7213a02b220c18fff"
     },
@@ -11342,7 +11342,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［比呂乃］",
       "jp": "でもさぁ、江漣と兄さんって#双子のわりには全然似てなくない？",
-      "zh": "",
+      "zh": "不过啊，江涟和哥哥，#明明是双胞胎却一点都不像呢？",
       "capacity_bytes": 60,
       "source_sha256": "cc78b576d55bb3b23395791bef710af0bd5f01f16e834c46e875014a1dc3e3ce"
     },
@@ -11352,7 +11352,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［エレン］",
       "jp": "そりゃそうよ。二卵性だもん",
-      "zh": "",
+      "zh": "那当然，毕竟是异卵嘛。",
       "capacity_bytes": 26,
       "source_sha256": "0d68146aeb2f14295a473ff6af5dad043e5455a308586d21f9583e5ffc07a1e6",
       "reference_zh": "“那当然，毕竟我们是异卵的。”"
@@ -11363,7 +11363,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［比呂乃］",
       "jp": "ねぇねぇ、お兄さんって、もしかしてさ#アメリカにいた頃から結構モテたとか？",
-      "zh": "",
+      "zh": "呐呐，你哥哥他，该不会#在美国的时候就挺受欢迎的吧？",
       "capacity_bytes": 74,
       "source_sha256": "0b0b80521f685491fdde08ebdc186b3864f3e25bafab041646c7b9d135950a64"
     },
@@ -11373,7 +11373,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［早苗］",
       "jp": "あ、それ聞いてみたいわね～是非とも",
-      "zh": "",
+      "zh": "啊，这个我也想听～务必说说。",
       "capacity_bytes": 34,
       "source_sha256": "9160c2e9979cf0b31c9ffddade36d40065100b515b0151bf37d68c79dccb9032",
       "reference_zh": "“啊，这个我也想听～#　请务必仔细说说。”"
@@ -11384,7 +11384,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［早苗］",
       "jp": "早速この妹を、学食で尋問しましょ！",
-      "zh": "",
+      "zh": "走，赶紧把妹妹带去食堂审问！",
       "capacity_bytes": 34,
       "source_sha256": "79b10d67ff72f3ab4e2529e3ebc69dc5df8aeba08ae39ceed6026569401ede6f",
       "reference_zh": "“走，我们赶紧把这当妹妹的带去食堂好好审问一下！”"
@@ -11395,7 +11395,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［エレン］",
       "jp": "あんたたちねぇ……",
-      "zh": "",
+      "zh": "你们两个啊……",
       "capacity_bytes": 18,
       "source_sha256": "c9785974dfe4f7cc06e2f77533882cca99ab529a87b338b9625be1c464e8c0d5"
     },
@@ -11405,7 +11405,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "小さな金属音をたて教室の床に#転がったそれに、誰も気付いた者はいない",
-      "zh": "",
+      "zh": "它发出细微金属声滚落在教室地板上，#却没有任何人注意到。",
       "capacity_bytes": 68,
       "source_sha256": "72f6166cc6e260cea040d034418e88fde33a5e87e1c61c59a0e1cae81235920d"
     },
@@ -11415,7 +11415,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（結局、ここしかないだろうな……）",
-      "zh": "",
+      "zh": "（到头来，也只有这里了吧……）",
       "capacity_bytes": 34,
       "source_sha256": "086606a6cd03a6586acbf30ab2e2d7a5415bb9f0ae63c055c22882111346b436"
     },
@@ -11425,7 +11425,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "昼休みの屋上に、人影はまばらだった#日差しは暖かいが、吹きつける風はまだ寒い",
-      "zh": "",
+      "zh": "午休的屋顶上人影稀疏。#阳光虽然温暖，但吹来的风依然寒冷。",
       "capacity_bytes": 76,
       "source_sha256": "ebd7b5f15391c6cde3abc17f3b03b9c1e642da5a839326a85d15e62f3e3a9e46"
     },
@@ -11435,7 +11435,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "食後の休憩時間をくつろぐには#いささか時期が早いらしい",
-      "zh": "",
+      "zh": "想要悠闲地享受饭后休息时间，#似乎还有点为时尚早。",
       "capacity_bytes": 54,
       "source_sha256": "4764cbaf7307477886d982149aaf20abc38327da17c7da27ce7bf562962bd3dc"
     },
@@ -11445,7 +11445,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……ここは#窓辺どころの騒ぎじゃないぞ……）",
-      "zh": "",
+      "zh": "（……这里可比#窗边危险多了……）",
       "capacity_bytes": 46,
       "source_sha256": "27dbfa8cbc72eba8e47d03ee3e9c219be290196e3136b698f9181b9a502d841e"
     },
@@ -11455,7 +11455,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［美緒］",
       "jp": "どうか、しました？",
-      "zh": "",
+      "zh": "怎么了吗？",
       "capacity_bytes": 18,
       "source_sha256": "b9274072f9defb7ad2f6a5ffeed5f9738c23facce0c3b1c76ce3ebcd6d338bcc"
     },
@@ -11465,7 +11465,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "もし、美緒の目の前で#突然の銃弾に襲われたら",
-      "zh": "",
+      "zh": "万一在美绪眼前#突然遭到枪击的话——",
       "capacity_bytes": 44,
       "source_sha256": "1ec346a104cb602ea75c219b82901bb2e8d307e125304b0dd24fc7a15040fc49"
     },
@@ -11475,7 +11475,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "脳漿を撒き散らして倒れる自分の姿を#想像してしまう",
-      "zh": "",
+      "zh": "不禁想象起自己脑浆四溅、#倒地身亡的模样。",
       "capacity_bytes": 50,
       "source_sha256": "6c9c00d377baf2e69608574afb63e1c82cca184da7bfed8a1e1d713602f80d83"
     },
@@ -11485,7 +11485,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……大丈夫だ……#まだ、そんなことには……）",
-      "zh": "",
+      "zh": "（……没事的……#现在还不会……）",
       "capacity_bytes": 46,
       "source_sha256": "6d555c5d45001df26703a69ffe95d4cfb62dd4691dac6fe0bd3f2a10c3441eae"
     },
@@ -11495,7 +11495,7 @@
       "file": "TAK0307.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "今はまだ、人目のある場所で襲われる#恐れはない。そんな理詰めの判断で#無理に自分を納得させる",
-      "zh": "",
+      "zh": "现在还不用担心在众目睽睽下遇袭。#我用这种合乎逻辑的判断#强行说服了自己。",
       "capacity_bytes": 90,
       "source_sha256": "9bb8715932e3184560d362d6f6a68f4da22ab97015d2b1973256d5a7af84c2dd"
     },
@@ -11505,7 +11505,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "……この辺に、しようか",
-      "zh": "",
+      "zh": "……就在这附近吃吧。",
       "capacity_bytes": 22,
       "source_sha256": "1f33922a37d825a8aa95812c7fcb4f90380e564e57a2df206c5d0bcfd68a3748"
     },
@@ -11515,7 +11515,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "春風を遮ってくれる場所を求めて#二人は昇降口の陰に腰を降ろした",
-      "zh": "",
+      "zh": "为了寻找能挡住春风的地方，#两人在楼梯口背风处坐了下来。",
       "capacity_bytes": 62,
       "source_sha256": "daadfaa749252bea16c1f2d67c0388b478cd044a400149f2b1c710ed12dba2d5"
     },
@@ -11525,7 +11525,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "あの……本当に味とか#自信がないんですけど……",
-      "zh": "",
+      "zh": "那个……味道什么的#我真的不太有自信……",
       "capacity_bytes": 46,
       "source_sha256": "1745c2fea34e430ecd596486f07b7f2005a8240a29d35f0b0b9c651625c3d73a"
     },
@@ -11535,7 +11535,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "藤枝さんの、手製なんだ？",
-      "zh": "",
+      "zh": "是藤枝同学亲手做的吗？",
       "capacity_bytes": 24,
       "source_sha256": "6a57de0a35ebd5532e9c2ff643919f5d6d5859fcb51d1049058456a6ce92e9f1",
       "reference_zh": "“这是藤枝自己做的？”"
@@ -11546,7 +11546,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（手作り弁当、か……）",
-      "zh": "",
+      "zh": "（手工便当，吗……）",
       "capacity_bytes": 22,
       "source_sha256": "26ceeeb70dde05482776fe56f4f84e058b1c84dff69e30f70ccb0cf54988cac8"
     },
@@ -11556,7 +11556,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "この子にしては積極的な行動に見える#おそらくは、早苗の無責任な作戦指令だろう",
-      "zh": "",
+      "zh": "对这孩子来说算是很积极的举动了。#恐怕是早苗不负责任的作战指令吧。",
       "capacity_bytes": 76,
       "source_sha256": "43ec3d1dce6f82e5609e5e142b47bfd386ce461b8a09b022dab33c1349bf30b1"
     },
@@ -11566,7 +11566,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……まったく、完全に玩具にされてるな#二人とも）",
-      "zh": "",
+      "zh": "（……真是的，完全被当成玩具了啊，#我们两个都。）",
       "capacity_bytes": 50,
       "source_sha256": "7b9f5733236694e5e1ea0d1f120c8dc7b5ff9d49d2a3460d42ef9bc7cb60a2c1"
     },
@@ -11576,7 +11576,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "よく作るのかい？　弁当",
-      "zh": "",
+      "zh": "你经常做吗？便当。",
       "capacity_bytes": 22,
       "source_sha256": "d82c2782640d97d8cc071ecd64d17d55a7e3b5a9df8a91c101c7954e81d04009"
     },
@@ -11586,7 +11586,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "母が外で働いてるんで#炊事はわたしがやってるんです",
-      "zh": "",
+      "zh": "因为母亲在外工作，#做饭都是我负责的。",
       "capacity_bytes": 50,
       "source_sha256": "8fce5c48e11b40d70c1f32e00086ecfcc47f6dbd10d5bbac922b7a593d7ff35e"
     },
@@ -11596,7 +11596,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "作るっていっても#いつも前の日の残り物ですから",
-      "zh": "",
+      "zh": "虽说是做饭，#平时也都是用前一天剩菜。",
       "capacity_bytes": 46,
       "source_sha256": "ee7b57c5758c4fee0056742641119b10990820eadc19304b105f352573e5c136"
     },
@@ -11606,7 +11606,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "あ……今日のは、違いますよ",
-      "zh": "",
+      "zh": "啊……不过今天的不一样哦。",
       "capacity_bytes": 26,
       "source_sha256": "e4ceb0cd25ce5a01997636e2d54bf0065e2b790ad10909eaa3db8d20b068a525",
       "reference_zh": "“啊……但今天的不一样哦。”"
@@ -11617,7 +11617,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "解ってるって。ちゃんと作ってあるもんな",
-      "zh": "",
+      "zh": "我知道的。看得出是用心做的嘛。",
       "capacity_bytes": 38,
       "source_sha256": "f0999f03d276bff8e3cc1862a73a771ff9678511ededc54d681023bd8ba4f996"
     },
@@ -11627,7 +11627,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "すごく美味しいよ。ありがとう",
-      "zh": "",
+      "zh": "非常好吃哦。谢谢你。",
       "capacity_bytes": 28,
       "source_sha256": "37f3d87c3b84b8f9ed2fa211dec865e42982faed4b828c1dd7d513bf48eb3fac",
       "reference_zh": "“很好吃，谢谢你。”"
@@ -11638,7 +11638,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "……そ、そんな……嬉しいです……",
-      "zh": "",
+      "zh": "……哪、哪有……我好开心……",
       "capacity_bytes": 32,
       "source_sha256": "36ef790021dde0e2edd42c518e6cad016c18b216c09e4f76738b726d1ac31065"
     },
@@ -11648,7 +11648,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（まるで逆だな……#そう、キャルの時とは……）",
-      "zh": "",
+      "zh": "（简直完全相反啊……#对，和凯露那时候……）",
       "capacity_bytes": 46,
       "source_sha256": "18d5a6a4f2373cc6ff8350ecdcd4dfef35127f26ceb51a76d28aeeaa56a5e994"
     },
@@ -11658,7 +11658,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（手料理なんて食べるのは#彼女と一緒に暮らしてた、あの時以来だ……）",
-      "zh": "",
+      "zh": "（能吃到亲手做的饭菜，#还是自和她一起生活的那时以来……）",
       "capacity_bytes": 68,
       "source_sha256": "36ca2eee1f9b43068cfdea99162ebe5ce0b154c63adcc3e1086a04dbd7637424"
     },
@@ -11668,7 +11668,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（殺伐とした毎日の中で#ほんのいっときだけ心安らいだ#あの頃の生活……）",
-      "zh": "",
+      "zh": "（在充满杀伐的每一天里，#唯独片刻能让心灵安宁的#那段生活……）",
       "capacity_bytes": 70,
       "source_sha256": "501abf2a3aafd1a1862cd33df9728b669ee5c17b8a6cc68e717aa8ea3ec417e0"
     },
@@ -11678,7 +11678,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……やめよう。今は、忘れるんだ……）",
-      "zh": "",
+      "zh": "（……打住。现在，先忘掉吧……）",
       "capacity_bytes": 38,
       "source_sha256": "66b943543f82fd12a513acf4cfd9a23c933d738795f14353b4550c30453664a3"
     },
@@ -11688,7 +11688,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（今の俺は、美緒の恋人……そう演じている#以上……せめて傍にいるときぐらい#美緒のことだけを考えるべきだ……）",
-      "zh": "",
+      "zh": "（现在的我是美绪的恋人……既然决定#扮演下去，至少待在她身边的时候，#应该只想着美绪的事……）",
       "capacity_bytes": 108,
       "source_sha256": "34de618062392de482d32b24f77b2aaca6b4a0c4000f23fe71a60b36bda2ae55"
     },
@@ -11698,7 +11698,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "しばらく他愛もない話をしているうちに#漫然と時間は流れていく",
-      "zh": "",
+      "zh": "闲聊着无关紧要的话题，#时间就这样漫无目的地流逝。",
       "capacity_bytes": 60,
       "source_sha256": "90d1b12d80d15f5b990f05fc7eea353fb7578251255b2d38742aa111b7b2a2c7"
     },
@@ -11708,7 +11708,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "5限まで、まだ時間あるよね",
-      "zh": "",
+      "zh": "离第５节课还有时间吧。",
       "capacity_bytes": 26,
       "source_sha256": "aeb81d28784ef175c8e8eb1606837ba62b4ac4116bb709ee831bdc3bda61b7de",
       "reference_zh": "“离第5节课开始，还有时间吧？”"
@@ -11719,7 +11719,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "ええと……",
-      "zh": "",
+      "zh": "嗯……",
       "capacity_bytes": 10,
       "source_sha256": "2bf28f5cd46d2a58d298b41fe9d458028d514e68ee4b20678207a98eda4013c1"
     },
@@ -11729,7 +11729,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "何気ない問いかけに、美緒は懐に手を入れた#彼女は、腕時計を使わないらしい",
-      "zh": "",
+      "zh": "面对随口一问，美绪把手伸进了怀里。#她似乎不戴手表。",
       "capacity_bytes": 72,
       "source_sha256": "0f18a4876728652382b60b56c212eaae8f35a23369c529e5e11a0eb81d674af7"
     },
@@ -11739,7 +11739,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "だが美緒が取りだしたのは#懐中時計でもなかった",
-      "zh": "",
+      "zh": "然而美绪掏出来的，#却也并不是怀表。",
       "capacity_bytes": 46,
       "source_sha256": "73aab72b022fb2e824bdb51a03eacf16906e97b9961d85c9677a8275a093a70e"
     },
@@ -11749,7 +11749,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "どぎつく黄金に輝く、男物の高級腕時計",
-      "zh": "",
+      "zh": "一块闪耀着刺眼金光的男式高级腕表。",
       "capacity_bytes": 36,
       "source_sha256": "8e143e5ea14a31c0b18b538c0fd5578afe5d87738d0cd37ad2782e03cf0ffbf4"
     },
@@ -11759,7 +11759,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "高級感よりむしろ、趣味の悪さが#先に立つほどの、けばけばしい腕時計だ#美緒にはまったく似つかわしくない",
-      "zh": "",
+      "zh": "与其说是高级感，不如说#俗气感更占上风的浮夸腕表，#与美绪实在格格不入。",
       "capacity_bytes": 100,
       "source_sha256": "8f1bc1058aa8fa785273ed8579ca7d21222d0aeab8f0b0c14afaa53b02f1455f"
     },
@@ -11769,7 +11769,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "……ものすごい時計だね",
-      "zh": "",
+      "zh": "……真是块气派的表呢。",
       "capacity_bytes": 22,
       "source_sha256": "9f470cbaffa065de7f242eb2cd4a594c8e193d4c757d89d4974a20601e77d2fd",
       "reference_zh": "“……这表还真让人印象深刻。”"
@@ -11780,7 +11780,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "ああ、これ",
-      "zh": "",
+      "zh": "啊，这个。",
       "capacity_bytes": 10,
       "source_sha256": "352896b33a19c9ea28d990358837711879fc85f7143062fd4e9a24dccbc10885"
     },
@@ -11790,7 +11790,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "変ですよね？　こんな時計、使ってるなんて",
-      "zh": "",
+      "zh": "很奇怪吧？居然在用这种表。",
       "capacity_bytes": 40,
       "source_sha256": "b94e13435c217b61191f5970a5ab71e407dc58f3e4aa640e6799cd39b3dd6ff7",
       "reference_zh": "“我居然会用这种表，很奇怪对吧？”"
@@ -11801,7 +11801,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "ちょっと腕には巻けないから#いつもポケットに入れてるんです",
-      "zh": "",
+      "zh": "因为不太好戴在手腕上，#所以平时都放在口袋里。",
       "capacity_bytes": 58,
       "source_sha256": "605da4e12307e14f2a0090db04f3ee1f485161c509a3101863b0adfd5ec04165"
     },
@@ -11811,7 +11811,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "でも、何でそんな時計を？",
-      "zh": "",
+      "zh": "不过，怎么会用这种表？",
       "capacity_bytes": 24,
       "source_sha256": "714b7121e8b0292011578a3472998d2e45931076de8ece2446d7af1ddec4822e"
     },
@@ -11821,7 +11821,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "叔父の形見なんです",
-      "zh": "",
+      "zh": "这是叔叔的遗物。",
       "capacity_bytes": 18,
       "source_sha256": "6637ab4557f3ac1d7fa5e54e6e09d70615c09658edf9dd9511bc4f5ce497331c",
       "reference_zh": "“这是我叔叔的遗物。”"
@@ -11832,7 +11832,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（叔父……）",
-      "zh": "",
+      "zh": "（叔叔……）",
       "capacity_bytes": 12,
       "source_sha256": "f0394d8d628648851943bbdcc5c94168db4e731503b57d6d0938f7796a3368fa"
     },
@@ -11842,7 +11842,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "エレンに受けた説明が脳裏に甦る",
-      "zh": "",
+      "zh": "从艾涟那里听来的说明浮上心头。",
       "capacity_bytes": 30,
       "source_sha256": "380d176c67b6955d42de05012efba9ac9b75800c45c74b2791e2becfa6a50bdd"
     },
@@ -11852,7 +11852,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "美緒が叔父だと思い込んでいる男、梧桐大輔",
-      "zh": "",
+      "zh": "被美绪当成叔叔的男人——梧桐大辅。",
       "capacity_bytes": 40,
       "source_sha256": "6d35d949f16566c038a6988e0b8103fc9b1c1f868272fbb5e874de000ba2c389"
     },
@@ -11862,7 +11862,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "……その叔父さんとは、仲が良かったのかい？",
-      "zh": "",
+      "zh": "……你和那位叔叔关系很好吗？",
       "capacity_bytes": 42,
       "source_sha256": "6d6dfa19d92722919fe13eb4082231d3e99ef2c40f02d44263f77ec1ce7ab38d"
     },
@@ -11872,7 +11872,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "ええ……",
-      "zh": "",
+      "zh": "嗯……",
       "capacity_bytes": 8,
       "source_sha256": "f238983b2ff0a6846edc7d50fdc5ae34e5517d609fcb1bc1f64e3732628fa580"
     },
@@ -11882,7 +11882,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "貿易の仕事で、いつも外国にいる人だったんで#滅多に会えなかったんだけど",
-      "zh": "",
+      "zh": "因为他做贸易工作，总在国外，#很少能见到面，",
       "capacity_bytes": 70,
       "source_sha256": "a1a6d7451fe1a62a1b2a101a4f697eee8af81ee0184333c28cfcba4efb4fa3bd"
     },
@@ -11892,7 +11892,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "私には色々と、すごく良くしてくれました",
-      "zh": "",
+      "zh": "不过对我各方面都特别照顾。",
       "capacity_bytes": 38,
       "source_sha256": "58862a5de43f3f6f1802220ceaa7a6ff0f01fe7234fbe6e2d1b9e1750f56a6c4",
       "reference_zh": "“不过，他一直都对我很好。”"
@@ -11903,7 +11903,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "そう……",
-      "zh": "",
+      "zh": "这样……",
       "capacity_bytes": 8,
       "source_sha256": "3dc43ff901193698fff1b361a6caea901e4ae07f758cfbb38e8fe634d40bfa40"
     },
@@ -11913,7 +11913,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "そう、なんだ……",
-      "zh": "",
+      "zh": "是、这样啊……",
       "capacity_bytes": 16,
       "source_sha256": "7e08defdcbff3189b978b440b85c6d9911691a670dcacfdd27ceed740b675ad3"
     },
@@ -11923,7 +11923,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "私、まだ赤ん坊だった頃に#父を亡くしたんです",
-      "zh": "",
+      "zh": "我还在襁褓中的时候，#父亲就去世了。",
       "capacity_bytes": 44,
       "source_sha256": "9776181adf61fb9a557655e401f623db7fa8f9217784972e599ce249d0f20305"
     },
@@ -11933,7 +11933,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "その後、母は、父の実家とそりが#合わなくなったらしくて#すぐに藤枝の家に戻ってしまって",
-      "zh": "",
+      "zh": "之后，母亲似乎和父亲娘家#处不来，#很快就带着我回了藤枝家。",
       "capacity_bytes": 84,
       "source_sha256": "66d41fbda132466d91062d0ffcc50bbb8684fe85ea2901611b3649d9c5df1a22"
     },
@@ -11943,7 +11943,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "だから私、父のことは全然知らなかったんです#母も話してくれないし",
-      "zh": "",
+      "zh": "所以我对父亲一无所知，#母亲也从来不肯跟我提起。",
       "capacity_bytes": 64,
       "source_sha256": "00d047914734ed096060c39640d841d460d76fe923f7b4da8a1d840c3b386833"
     },
@@ -11953,7 +11953,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "でも叔父は、父のこと、色々教えてくれました",
-      "zh": "",
+      "zh": "但叔叔却告诉了我许多父亲的事。",
       "capacity_bytes": 42,
       "source_sha256": "c3ca09c4f33ff74efe598c16c8f19fa76d4ce6ecd94a5277d76d453133e3c2c6"
     },
@@ -11963,7 +11963,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "話し方とか、癖とか#好きだった食べ物だとか……",
-      "zh": "",
+      "zh": "说话方式啦、习惯啦，#喜欢吃的食物什么的……",
       "capacity_bytes": 46,
       "source_sha256": "82324d421b71d11b1370bc0461056be1bcbb1bb08f692e908668b29006613b92"
     },
@@ -11973,7 +11973,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "会ってるのは、母には内緒だったんですけどね",
-      "zh": "",
+      "zh": "当然，见面是瞒着母亲偷偷去的。",
       "capacity_bytes": 42,
       "source_sha256": "3386b23e13a7e658e283d7ca6643692e4a4d48a88d46e74e376e8b7c9deea644",
       "reference_zh": "“当然，我们都是瞒着母亲偷偷见面。”"
@@ -11984,7 +11984,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "ふぅん……",
-      "zh": "",
+      "zh": "哦……",
       "capacity_bytes": 10,
       "source_sha256": "e6f87afdbd0f94f52dac6b59fa9a7ea3a43a70e4a098b41b7bce76b725f63bb2"
     },
@@ -11994,7 +11994,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "父の家系の人たちとは#今も全然、交流がないんです",
-      "zh": "",
+      "zh": "我和父亲那边的亲戚，#至今也完全没有来往。",
       "capacity_bytes": 48,
       "source_sha256": "6334625865f31238ad024d399ea878a614c55c158b57ae2413b712da700e598f"
     },
@@ -12004,7 +12004,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "だから私、お墓参りもできないんです",
-      "zh": "",
+      "zh": "所以我连扫墓都去不了。",
       "capacity_bytes": 34,
       "source_sha256": "aaec6d4bb3147ceb17bca00d87e9248b11d81dd213a8d0d0d847a6c286ec43fe",
       "reference_zh": "“所以连扫墓都去不了。”"
@@ -12015,7 +12015,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "どこで父や叔父が眠っているのかさえ#知らなくて",
-      "zh": "",
+      "zh": "甚至连父亲和叔叔葬在哪里，#我都不知道。",
       "capacity_bytes": 46,
       "source_sha256": "d344180cd4f5fd9b02ce9de24edded633e45bc1e604f980610a4a27f72238f62"
     },
@@ -12025,7 +12025,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "でも……じゃあ、その時計は？",
-      "zh": "",
+      "zh": "可是……那，这块表呢？",
       "capacity_bytes": 28,
       "source_sha256": "d563efd3fe3ae1432415eef050136d970e6f4c3032088b6cce0167ec6f66f913",
       "reference_zh": "“那……这块表呢？”"
@@ -12036,7 +12036,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "これは、叔父の部下だったっていう人が#届けてくれました",
-      "zh": "",
+      "zh": "是一位自称叔叔部下的人#专门送过来的。",
       "capacity_bytes": 54,
       "source_sha256": "bc95ce6e24b38a9c3b5713fd33448a807ad0e51aa701cccb50939b00ac022fc2",
       "reference_zh": "“是一位自称叔叔部下的人送来的。”"
@@ -12047,7 +12047,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "志賀、だろう",
-      "zh": "",
+      "zh": "是志贺吧。",
       "capacity_bytes": 12,
       "source_sha256": "4cb300e2065a843e4ba1f8565ea1485c6e3def063a287b382efc7f773750e525"
     },
@@ -12057,7 +12057,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "出張先で、事故に遭ったんだそうです",
-      "zh": "",
+      "zh": "听说是在出差时遭遇了事故。",
       "capacity_bytes": 34,
       "source_sha256": "8c0733d024892c51ddb9006d9b995a1ec12b3f094b797ed950947494c05e50ce",
       "reference_zh": "“听说叔叔是在出差时遭遇了事故。”"
@@ -12068,7 +12068,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "……もう、2年くらい前になるのかな",
-      "zh": "",
+      "zh": "……大概，已经有两年了吧。",
       "capacity_bytes": 34,
       "source_sha256": "222b07569f39cabd14165dd9166b044e31c98255cbedd50edc0f4dd0692c78dc",
       "reference_zh": "“那已经是两年前的事了……”"
@@ -12079,7 +12079,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "2年前、ロサンゼルス＝ハーバーの夜霧の中で#壮絶な最期を遂げた梧桐大輔",
-      "zh": "",
+      "zh": "两年前，在洛杉矶港的夜雾之中#迎来壮烈终局的梧桐大辅。",
       "capacity_bytes": 68,
       "source_sha256": "ff086a91e473ed292c7ccb5d588085d9c43befcec3b1b19e9bb08b6eec22d8b6"
     },
@@ -12089,7 +12089,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "闇を裂くマズルフラッシュが、瞼の裏に蘇る",
-      "zh": "",
+      "zh": "撕裂黑暗的枪口焰，在眼睑后复苏。",
       "capacity_bytes": 40,
       "source_sha256": "16f183930566f11a257330b3ccaf7e44a9e6059ce95612d1315a2d1c0e13a437"
     },
@@ -12099,7 +12099,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "あの夜、AKライフルの掃射で梧桐と#その一味を葬ったのは、エレンだった#美緒が親友と信じているエレン",
-      "zh": "",
+      "zh": "那一夜，用ＡＫ步枪扫射葬送了梧桐#及其一伙人的，正是艾涟——#美绪深信不疑的挚友艾涟。",
       "capacity_bytes": 96,
       "source_sha256": "55810dac78abcd332786eb47ce8e651804d67298eec5637c86f3d61514dabbda"
     },
@@ -12109,7 +12109,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……美緒には、絶対に知らせられない……#事実は残酷すぎる……）",
-      "zh": "",
+      "zh": "（……绝不能让美绪知道……#真相实在太过残酷……）",
       "capacity_bytes": 64,
       "source_sha256": "eb83d83a4e319c21e0862a4e28c434520776ee09feb02d21e478bf8608e322fb"
     },
@@ -12119,7 +12119,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［早苗］",
       "jp": "ああ、いたいた",
-      "zh": "",
+      "zh": "啊，找到了。",
       "capacity_bytes": 14,
       "source_sha256": "d828dcfaa78cfd7df79067205cd41f146fa80df96f964b5ca82d194365b71b36"
     },
@@ -12129,7 +12129,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "不意に現れた闖入者に、重い思考が中断された",
-      "zh": "",
+      "zh": "突然出现的闯入者，打断了沉重的思绪。",
       "capacity_bytes": 42,
       "source_sha256": "024e2520708bb7c3236081cef45f825b0716166969c5b4f2ce31a53439c44c72"
     },
@@ -12139,7 +12139,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［早苗］",
       "jp": "……あちゃぁ、お取り込み中？",
-      "zh": "",
+      "zh": "……哎呀，正在忙着呢？",
       "capacity_bytes": 28,
       "source_sha256": "2e9c3f5bf9371f07b525c554a2e3263d8e2ea2468586dd86dde771a4fea724b3",
       "reference_zh": "“……哎呀，我是不是打扰到你们了？”"
@@ -12150,7 +12150,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "……!!",
-      "zh": "",
+      "zh": "…！！",
       "capacity_bytes": 6,
       "source_sha256": "250c3adeca533e49a86859fdf516ff10a513d288e8dd6769fee52708855c98f9"
     },
@@ -12160,7 +12160,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "あのな、お前……",
-      "zh": "",
+      "zh": "我说你啊……",
       "capacity_bytes": 16,
       "source_sha256": "bcbd7558ad81a84796c9b660d7c43cd7eafc37663cb81dd359ae5444d46e93f4"
     },
@@ -12170,7 +12170,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "自分からけしかけといて#今度は邪魔するのか？",
-      "zh": "",
+      "zh": "明明是你自己怂恿的，#现在又来打扰吗？",
       "capacity_bytes": 44,
       "source_sha256": "797f9bc511148e4af2ef5550d95f708f9120d3703ffa2c2b61a1e1019f5e5986"
     },
@@ -12180,7 +12180,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［早苗］",
       "jp": "そりゃ、あたしだって不本意なんだけどさぁ",
-      "zh": "",
+      "zh": "那我也不想的嘛，可……",
       "capacity_bytes": 40,
       "source_sha256": "64fb8638ad222ab64317c09a0571baa98925dd80d72fc04407e5e435890c8a4c",
       "reference_zh": "“我也不想啊。”"
@@ -12191,7 +12191,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［早苗］",
       "jp": "海の向こうからのお客さんじゃ#仕方ないでしょ？",
-      "zh": "",
+      "zh": "漂洋过海来的客人找上门，#那也没办法吧？",
       "capacity_bytes": 46,
       "source_sha256": "0c7deb8ab1e96665956b0c8eee8066eb0c5eb9e144c907d536479cdf75a063ae"
     },
@@ -12201,7 +12201,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……何だと？）",
-      "zh": "",
+      "zh": "（……什么？）",
       "capacity_bytes": 16,
       "source_sha256": "d2c7d363cc06a07bd3d3655efb66aace2b3a4395726c057f3c24b7bd87721931"
     },
@@ -12211,7 +12211,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［早苗］",
       "jp": "恩師のギュゼッペ先生がお見えよ#いま中庭にいるわ",
-      "zh": "",
+      "zh": "恩师朱塞佩先生来访了哦，#现在就在中庭里。",
       "capacity_bytes": 48,
       "source_sha256": "48b32aaf916a345f9b75efe7912f8a76450c721b22fde4d51536262bb64305b0"
     },
@@ -12221,7 +12221,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "昨日のキャルに引き続いての訪問者",
-      "zh": "",
+      "zh": "继昨天的凯露之后又一位访客。",
       "capacity_bytes": 32,
       "source_sha256": "c09ee1315a334259a32d4f74661735be8b7fe5356ff3af8b1205a562abd4c56d"
     },
@@ -12231,7 +12231,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "考えるまでもなかった。こういう#芝居がかった真似をしたがる者といえば#心当たりは一人しかいない",
-      "zh": "",
+      "zh": "根本无需多想。会故意搞出这种#戏剧性把戏的人，#我只想到这么一个。",
       "capacity_bytes": 92,
       "source_sha256": "c75f5be649878b70923aea1c96f91dadbcc2fe34497e62e2b835f95baa2fbf42"
     },
@@ -12241,7 +12241,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［美緒］",
       "jp": "……吾妻さん、行かないと",
-      "zh": "",
+      "zh": "……吾妻同学，快去吧。",
       "capacity_bytes": 24,
       "source_sha256": "3b18e4b83e7cf829c7b6aeeb8ac01bb722c04357185b1acdb3ef75698b5d460a"
     },
@@ -12251,7 +12251,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［玲二］",
       "jp": "ごめんな……残しちゃって#……あとでまた貰うから",
-      "zh": "",
+      "zh": "抱歉啊……剩下了这么多，#回头我再吃。",
       "capacity_bytes": 48,
       "source_sha256": "e9fe65a86591e490b06faa8cee7541f9fe4d91fe7c37c59945fc75fad28c40bd"
     },
@@ -12261,7 +12261,7 @@
       "file": "TAK0308.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "謝って、美緒に食べかけの弁当を返す#だが正直なところ、食欲は完全に失せていた",
-      "zh": "",
+      "zh": "道了声歉，把吃了一半的便当还给美绪。#不过说实话，食欲已经彻底没了。",
       "capacity_bytes": 76,
       "source_sha256": "58769ad5b14c2d673a6f389b68ac9c9daff5c901f05d3aff9178b7da05ed4438"
     },
@@ -12271,7 +12271,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "中庭のベンチに腰掛けたその男は#存分に注目を集めていた",
-      "zh": "",
+      "zh": "坐在中庭长椅上的那个男人，#正毫无保留吸引众人目光。",
       "capacity_bytes": 54,
       "source_sha256": "1a1a3367a54a63078b999a17dbe39f93a14783b072b3a91a533275664e47d0db"
     },
@@ -12281,7 +12281,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "学生たちは皆、一様に好奇の視線を向けて#いたが、本人は気にした様子もなく、いかにも#気さくに、屈託のない微笑を返している",
-      "zh": "",
+      "zh": "学生们都一致投去好奇的视线，#但本人却丝毫不在意，反而显得#十分随和，报以毫无阴霾的微笑。",
       "capacity_bytes": 118,
       "source_sha256": "d5c7e9eded876f9c12e587c46b67bb5483b152c3ec697c8b04ca554a43a0b3a5"
     },
@@ -12291,7 +12291,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "昼休みが終わり#生徒たちが校舎の中に消えてゆく",
-      "zh": "",
+      "zh": "午休结束了，#学生们纷纷走进教学楼。",
       "capacity_bytes": 46,
       "source_sha256": "b0cf4f5a23a324329d74a55a34370f963f421da134770335d94fbbb5bc660233"
     },
@@ -12301,7 +12301,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……ようやく周りの視線が#消えてくれた……）",
-      "zh": "",
+      "zh": "（……周围的视线#总算消失了……）",
       "capacity_bytes": 46,
       "source_sha256": "1eb965a00d98c697fe14c04f89153af5a695b4eb04403e6943d5a8b2b9655762"
     },
@@ -12311,7 +12311,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（奴と逢っている所は……#誰にも見られたくない……#無関係の他人には……）",
-      "zh": "",
+      "zh": "（我和这家伙见面的情景……#不想被任何人看到……#尤其是无关的旁人……）",
       "capacity_bytes": 72,
       "source_sha256": "df4d4f43741ec9e87317f433ee4ea784a2b276be824f3d336d12a545a6cdb502"
     },
@@ -12321,7 +12321,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "一体なにが可笑しいのか#静寂に包まれた中庭で、サイスは#依然として笑顔のまま、植木を眺めている",
-      "zh": "",
+      "zh": "不知究竟有什么好笑的，#在寂静的中庭里，塞斯#依然挂着笑容，眺望着花木。",
       "capacity_bytes": 92,
       "source_sha256": "ec46064ca5b2d7501e6d05abaa14af2189ccfaec619bb1171ca6730517c8b484"
     },
@@ -12331,7 +12331,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "もう一度、周囲に人目がないのを確認してから#玲二はサイスの待つベンチへと歩み寄った",
-      "zh": "",
+      "zh": "再次确认四周无人后，#玲二朝塞斯等候的长椅走去。",
       "capacity_bytes": 82,
       "source_sha256": "1e2d64bd251da931d941beb9ea8f0edd8df8293e0ea0505061dce012598d2ae8"
     },
@@ -12341,7 +12341,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "……随分と、待たせてくれたな",
-      "zh": "",
+      "zh": "……让我等得够久啊。",
       "capacity_bytes": 28,
       "source_sha256": "53386457e3e67ab10c6223741e59678f3cd6632816c9a2bad18d2080d0212037",
       "reference_zh": "“……让我等得真久啊。”"
@@ -12352,7 +12352,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（返事なんか、必要ない……）",
-      "zh": "",
+      "zh": "（没必要回答……）",
       "capacity_bytes": 28,
       "source_sha256": "f5454296b141baf069b933ec305a2092c66d506166a08a45328d93f854906726"
     },
@@ -12362,7 +12362,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（こいつにくれてやるのは、死だけで充分だ#……俺の手で、直接……#その薄ら笑いを消してやる……）",
-      "zh": "",
+      "zh": "（我能送给这家伙的，唯有死亡而已。#我要亲手、直接……#抹去他那副冷笑……）",
       "capacity_bytes": 94,
       "source_sha256": "0a7c09af793a25aafaf53611cffa7301f145c1de69555856c6e27aa75b2d179a"
     },
@@ -12372,7 +12372,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "そうだ。お前には私が殺せる",
-      "zh": "",
+      "zh": "没错。你确实杀得了我。",
       "capacity_bytes": 26,
       "source_sha256": "dec3c2230a5915032e723c2671691980626ed861f0ddbbb107eab31a986f40f0",
       "reference_zh": "“没错。你确实能杀了我。”"
@@ -12383,7 +12383,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "命令でもなく、追いつめられてでもなく#ただ己が意志のみによって",
-      "zh": "",
+      "zh": "既非受命于人，也非走投无路，#仅仅凭藉一己之意志。",
       "capacity_bytes": 62,
       "source_sha256": "8d5cf1353ac8364913372a985c54247148636e43c0f1d3fd77694a597e190a98"
     },
@@ -12393,7 +12393,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "それがお前の、特筆すべき点だよ。ツヴァイ",
-      "zh": "",
+      "zh": "这正是你值得大书特书之处啊，Ｚｗｅｉ。",
       "capacity_bytes": 40,
       "source_sha256": "184e1584edb9994fb88ea303e005a668a8247f510ebaa7013bbe0800f393fd58"
     },
@@ -12403,7 +12403,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "相手のあまりに平然とした様子に#思わず疑念が沸いてくる",
-      "zh": "",
+      "zh": "对方那过于泰然自若的态度，#让人不禁心生疑窦。",
       "capacity_bytes": 54,
       "source_sha256": "1d7b2a686563f2f902bd3c20af8c952cffd606693241969d8dd5c7aed37c56f1"
     },
@@ -12413,7 +12413,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……こいつ、一体なんのために……？）",
-      "zh": "",
+      "zh": "（……这家伙，到底想干什么……？）",
       "capacity_bytes": 38,
       "source_sha256": "e8aca72b8ed63e78c6964e384061eff7e2fe2f7b71ae5f38330e878b76dd9d35"
     },
@@ -12423,7 +12423,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "純粋な殺意に支えられた君と#小手先の催眠で心を補強したアインとでは#輝きも硬度も違う",
-      "zh": "",
+      "zh": "由纯粹杀意支撑的你，#与用浅薄催眠加固内心的Ｅｉｎ相比，#光辉与硬度截然不同。",
       "capacity_bytes": 82,
       "source_sha256": "4dd4ad1f3345464d9fc8499a2ed64055e4e752f0c40d31605a6d96aa4fdcdaff"
     },
@@ -12433,7 +12433,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "喩えれば、ダイヤモンドのようなものだ#人工の模造品は、とうてい天然の結晶には#及ばない",
-      "zh": "",
+      "zh": "打个比方，就像是钻石一样。#人工的仿制品，终究无法企及#天然的结晶。",
       "capacity_bytes": 84,
       "source_sha256": "cd00fd762054890db64043394f21859da429da329b03ca9ccb8c4c3766879d89"
     },
@@ -12443,7 +12443,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "君はある意味、失敗作なわけだが……#それでも私の研究に#新たな方向性を示唆してくれた",
-      "zh": "",
+      "zh": "从某种意义上说，你虽是个失败品……#却依然为我的研究#指明了新的方向。",
       "capacity_bytes": 82,
       "source_sha256": "51721492f94ee61dc414b1705ec9d8a5c99ab00dfd562a2ae5634cfe1e2d542a"
     },
@@ -12453,7 +12453,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "そこで私は、今度は憎悪というテーマについて#模索してみたんだよ",
-      "zh": "",
+      "zh": "于是我这次，试着以憎恶为主题#进行了探索。",
       "capacity_bytes": 62,
       "source_sha256": "283c30522e3b434d2d7e23c9d81c960b5946fbc4d93804b0b3b68fbe182ea54d",
       "reference_zh": "“因此，我这次尝试以‘憎恶’为主题，#　进行了全新的探索。”"
@@ -12464,7 +12464,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "見てくれたかね？　私の誇る第三作は？",
-      "zh": "",
+      "zh": "你见过了吧？我引以为傲的第三号作品。",
       "capacity_bytes": 36,
       "source_sha256": "dd016e66d7153451b8117ed1b33f03d3d39ab2dee4588c2da26adf0027201201",
       "reference_zh": "“你见过了吗？#　我那引以为傲的第三件作品。”"
@@ -12475,7 +12475,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（第三作……だと？）",
-      "zh": "",
+      "zh": "（第三号……！？）",
       "capacity_bytes": 20,
       "source_sha256": "76f0456f2ac4d701a78522bb4b28c678a5b9d0ce11809669e686904951c1dac9"
     },
@@ -12485,7 +12485,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（こいつ、性懲りもなく……#また誰かを殺し屋に……）",
-      "zh": "",
+      "zh": "（这家伙，死性不改……#又把谁培养成了杀手……）",
       "capacity_bytes": 52,
       "source_sha256": "94e2dbc237d3bd4ab4515438bac3e24df94eb8f824a2ba506e5c138949ac62c7"
     },
@@ -12495,7 +12495,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……まさか……!?）",
-      "zh": "",
+      "zh": "（……难道……！？）",
       "capacity_bytes": 20,
       "source_sha256": "9c8d051c8f4c1f1cd5c3b84607b18ab04b6c8884efa1ce6ece3c014bb52fbfc4"
     },
@@ -12505,7 +12505,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二］",
       "jp": "……キャルに、何をした？",
-      "zh": "",
+      "zh": "……你对凯露，做了什么？",
       "capacity_bytes": 24,
       "source_sha256": "83c2fa0498415b65a6a61255a4b430792ff2285ccd38927a09c4166a9b70577c"
     },
@@ -12515,7 +12515,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "結論から言うと、何もしていないのだ",
-      "zh": "",
+      "zh": "先说结论吧，我什么都没做。",
       "capacity_bytes": 34,
       "source_sha256": "171fa485a6caa46d68674ec3d6d025165511c28b7da98ce4a54967694e2cf130"
     },
@@ -12525,7 +12525,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "催眠もなし。暗示もなし#記憶も価値観もまったく操作していない",
-      "zh": "",
+      "zh": "没有催眠，也没有暗示。#记忆与价值观全都未曾动过。",
       "capacity_bytes": 60,
       "source_sha256": "0fb28a15f488badb7761b37937a942fcda6bfa1d03a2b063a2b761e9c0c3035c"
     },
@@ -12535,7 +12535,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "ただ彼女の持ち前の憎しみだけを#徹底して磨き上げた",
-      "zh": "",
+      "zh": "只是将她与生俱来的憎恨，#彻底地打磨了一番。",
       "capacity_bytes": 50,
       "source_sha256": "7d2fd725b25f59ed39776659ffee58ad11f1ee5408c890faae3daea94cbd5203"
     },
@@ -12545,7 +12545,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "……まさしくダイヤの原石とも言うべき素材#だったからな",
-      "zh": "",
+      "zh": "……毕竟她正是堪称#钻石原石的绝佳素材啊。",
       "capacity_bytes": 54,
       "source_sha256": "0ee9431370dca01f47cbfbeaad42fc829ab99bd0ed2eaaf9f443465d9722a64f"
     },
@@ -12555,7 +12555,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "探し出したのはお前だそうだが#感謝に堪えんよ。よくあれだけの逸材を#私の手元に残してくれた",
-      "zh": "",
+      "zh": "听说把她找出来的人是你，#真是感激不尽。多谢你把那样的人才#留在了我身边。",
       "capacity_bytes": 88,
       "source_sha256": "4acb7ef4964ba8effd736d20e8231b1cd9368ce52b55403de7c5c41d878110ec"
     },
@@ -12565,7 +12565,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二］",
       "jp": "……そんな、そんな…ことって……",
-      "zh": "",
+      "zh": "……怎么、怎么……会这样……",
       "capacity_bytes": 32,
       "source_sha256": "3f6c57fdc5e636d3605da209d1818a78723aa6ac4e0f551d0df136d82e718c48"
     },
@@ -12575,7 +12575,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（キャルだけは…俺と同じにはしたくなかった#そう願っていたのに……）",
-      "zh": "",
+      "zh": "（唯独凯露…我不想让她变得跟我一样#明明是这么祈祷的……）",
       "capacity_bytes": 68,
       "source_sha256": "473006e0f6d559a70c8b04bff38601f88ae43681afa843196773b7d8078023b3"
     },
@@ -12585,7 +12585,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……よりによって、この男はっ……！）",
-      "zh": "",
+      "zh": "（……偏偏，这个男人他……！）",
       "capacity_bytes": 38,
       "source_sha256": "af89047caddf395e64eb2a999c1710808975e1105df3501aad44fbdf26a820c2"
     },
@@ -12595,7 +12595,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "怒りのあまり、目の前が冥くなる……",
-      "zh": "",
+      "zh": "愤怒之极，眼前一片漆黑……",
       "capacity_bytes": 34,
       "source_sha256": "4742f9b8a9afdfb203c18acd6c001f43bbe93bb11f508a973632dd7558409d53"
     },
@@ -12605,7 +12605,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二］",
       "jp": "……貴様、だけ…は……",
-      "zh": "",
+      "zh": "……唯独、你这家伙……",
       "capacity_bytes": 22,
       "source_sha256": "12d45779be1f289f331457d3cf91d9f15e00d249e136d41b02e298d4c5ccc86a"
     },
@@ -12615,7 +12615,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "許し難いかね？　憎いかね？",
-      "zh": "",
+      "zh": "觉得不可饶恕？恨之入骨？",
       "capacity_bytes": 26,
       "source_sha256": "eeb176eeab644b30d73d14e60e39d58ee0d7097be265d545c0b9f7ead50c5f14",
       "reference_zh": "“觉得不可饶恕？还是恨之入骨？”"
@@ -12626,7 +12626,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "だが、この場では殺せまい？#あまりにリスクが大きすぎるぞ",
-      "zh": "",
+      "zh": "但在这里，你杀不了我吧？#风险实在太大了。",
       "capacity_bytes": 56,
       "source_sha256": "fee8bba5831358dbb028859c1f61f3e47b473af2b6a7d453a0450fde34a35eff"
     },
@@ -12636,7 +12636,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……その、通りだ……）",
-      "zh": "",
+      "zh": "（……正如他所说……）",
       "capacity_bytes": 24,
       "source_sha256": "3a7f109fcd1ee5a2ccfe0dfbe755625ac2bb2164a76bafff29506b6a34c1340d"
     },
@@ -12646,7 +12646,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（殺すのは簡単だ#……悲鳴を上げる間も与えない……）",
-      "zh": "",
+      "zh": "（杀掉他很简单，#甚至不会给他惨叫的时间……）",
       "capacity_bytes": 52,
       "source_sha256": "59b1f567f31e8a51a1f657d3eeb8a16cf3b0cd0e73f525053b740c9c01750d6e"
     },
@@ -12656,7 +12656,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……だが、こいつは既に#大勢に見られてる……。俺と会っていた事を#早苗が知っている……）",
-      "zh": "",
+      "zh": "（……可是，这家伙已经被#许多人看到了……我和他见面的事#早苗也知道……）",
       "capacity_bytes": 88,
       "source_sha256": "fa246a4526b6d69481d63d882dd84e31f96ec6a2f9e697a08dc3bd77952cd822"
     },
@@ -12666,7 +12666,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "うむ、いいぞ。その自制",
-      "zh": "",
+      "zh": "嗯，很好，这份自制力。",
       "capacity_bytes": 22,
       "source_sha256": "a2d1e36c220fe39ad4d59e9a525b7507b44fcd2b32c734b93b0b69234a0273da",
       "reference_zh": "“嗯，很好。你的那份自制力。”"
@@ -12677,7 +12677,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "お前は純粋な憎悪とともに#冷静な判断力も兼ね備えている#……素晴らしいバランスだ",
-      "zh": "",
+      "zh": "你不仅拥有纯粹的憎恶，#还兼备冷静的判断力……#真是绝妙的平衡。",
       "capacity_bytes": 78,
       "source_sha256": "1e2ed268cf1feed734fcd73bf387d603d301aee6eb6732bcf6f40b33530b9342"
     },
@@ -12687,7 +12687,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "正直なところ#ドライはいささかやりすぎた感があってね",
-      "zh": "",
+      "zh": "说实话，Ｄｒｅｉ那边#总觉得稍微做得有点过火了。",
       "capacity_bytes": 52,
       "source_sha256": "f3b92e5309a485b7c9a0cb1d7303a87ac17f3cbd418ec9def222ef7a81560fca"
     },
@@ -12697,7 +12697,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "憎悪のあまり、まるきり制御のきかない代物に#なってしまったよ",
-      "zh": "",
+      "zh": "她因过度憎恶，#已经彻底变成一个无法控制的怪物了。",
       "capacity_bytes": 60,
       "source_sha256": "06c158c79191e0fd45690d5a7cb9d461f85785e4eef3cb392eef02593fe73ad2",
       "reference_zh": "“她被恨意冲昏了头脑，#　已经彻底变成了一个无法掌控的怪物。”"
@@ -12708,7 +12708,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "もしこの場に彼女がいれば、後先考えず#お前やアインに牙を剥くことだろうな",
-      "zh": "",
+      "zh": "要是她在这里，肯定会不顾后果地#向你和Ｅｉｎ龇牙咧嘴吧。",
       "capacity_bytes": 72,
       "source_sha256": "a680349f12fe71913a94955beeb9df04ce620d5dd2e0deca450f643ff39555e7"
     },
@@ -12718,7 +12718,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "だが、さすがに人目を忍ぶぐらいの知恵はある#さっきもアインを#どこかに誘導していたようだしね",
-      "zh": "",
+      "zh": "不过，她倒也还有避人耳目的理智。#刚才似乎就把Ｅｉｎ#引到什么地方去了。",
       "capacity_bytes": 90,
       "source_sha256": "ed7b4b3bd59e327f665fc5d9b1b8ae199696dde79c7fa3dbe9b21620dc960643"
     },
@@ -12728,7 +12728,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二］",
       "jp": "……何だと!?",
-      "zh": "",
+      "zh": "…什么！？",
       "capacity_bytes": 12,
       "source_sha256": "bf875741fd2814bc968b834369ffe1a14374a9a6533204e4e6bec23d4db69a7a"
     },
@@ -12738,7 +12738,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "アインも逃げるかと思いきや#意外に肝が座っているな#人目を避けてドライと対面する気らしいぞ",
-      "zh": "",
+      "zh": "本以为Ｅｉｎ会逃跑，没想到她#胆子还挺大嘛。似乎打算避开人群，#独自去面对Ｄｒｅｉ呢。",
       "capacity_bytes": 88,
       "source_sha256": "776e330ee80cace7d38ff3bbfe9b37e3ff0801afc4bdeb38832ff2a2a913ab9c"
     },
@@ -12748,7 +12748,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（エレン……一体どうして、そんな危険を？）",
-      "zh": "",
+      "zh": "（艾涟……到底为什么，要冒这种险？）",
       "capacity_bytes": 42,
       "source_sha256": "a5e1e91300f8467ba8bca023bb096ffcbcd588f34a6b1ecb23074e79b7830bab"
     },
@@ -12758,7 +12758,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（人の多い場所なら#手出しされることはないだろうに……）",
-      "zh": "",
+      "zh": "（只要待在人多的地方，#对方应该就不会出手才对……）",
       "capacity_bytes": 56,
       "source_sha256": "f889341e28f82feccfba89f3c7e26d31006bcaa5a9da1f9da6400bb927aef151"
     },
@@ -12768,7 +12768,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（いや、まさか……#まさか、やり合う気なのか？#……キャルと……!?）",
-      "zh": "",
+      "zh": "（不，难道……#难道她打算一战吗？#和凯露……！？）",
       "capacity_bytes": 66,
       "source_sha256": "dc24711409a96149d2fc1a4bffd513a99072739c85aba5dc3385ee2102c179b2"
     },
@@ -12778,7 +12778,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［サイス］",
       "jp": "助勢に行くなら、急ぎたまえ#校舎の裏の方角だったぞ",
-      "zh": "",
+      "zh": "想去助阵就趁早赶过去吧。#在教学楼后面。",
       "capacity_bytes": 50,
       "source_sha256": "aea0d87eaf72b0556f0c07b9312d73c3f1f06a2ab04e353f0448278ce9b857a6"
     },
@@ -12788,7 +12788,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（結局、こいつは#何がしたかったんだろう……#いや、今はそれどころじゃない……）",
-      "zh": "",
+      "zh": "（到头来，这家伙#究竟想干什么……#不，现在不是想这个的时候……）",
       "capacity_bytes": 78,
       "source_sha256": "4d9e76b09ad2b9fe3cb5fd7041c72007a9a77648e13a5bb065da816867cde1d7"
     },
@@ -12798,7 +12798,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "サイスのにやけ顔に背を向けると#後ろも見ずに走りだす",
-      "zh": "",
+      "zh": "背对塞斯那副得意洋洋的笑脸，#头也不回地狂奔而出。",
       "capacity_bytes": 52,
       "source_sha256": "49bd176e56f01ca0a8c55118fb49c24cbceecc176223f547b2b49b4a2299fb99"
     },
@@ -12808,7 +12808,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（……エレンが、キャルと会う……#どこか人目につかない場所、となると……）",
-      "zh": "",
+      "zh": "（……艾涟要和凯露见面……#若要选在避人耳目的地方，那便是……）",
       "capacity_bytes": 74,
       "source_sha256": "c2b292bb6920e1340d5396b1adc5cb8458bbdcf0f6479d64f74c7c1179fedcbd"
     },
@@ -12818,7 +12818,7 @@
       "file": "TAK0309.bin",
       "speaker_jp": "［玲二Ｍ］",
       "jp": "（あの礼拝堂か……！）",
-      "zh": "",
+      "zh": "（那座礼拜堂吗……！）",
       "capacity_bytes": 22,
       "source_sha256": "44947aef2bc68d044323d12ec3c0ca8fa57c9c827d4950e63b1dfa053b2d819f"
     },
@@ -12828,7 +12828,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "ステンドグラスの光を浴びながら#エレンは嗅ぎ馴れた静寂の空気を#深々と吸い込んだ",
-      "zh": "",
+      "zh": "沐浴着彩绘玻璃透下的光线，#艾涟深深吸入了一口#早已习惯的寂静空气。",
       "capacity_bytes": 78,
       "source_sha256": "82400939dca0a040a1a6d5961aa2b8b3005bbd683bd2739ca853d6f2a3d3d42b"
     },
@@ -12838,7 +12838,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［エレン］",
       "jp": "いい加減、出てきたら？",
-      "zh": "",
+      "zh": "差不多该出来了吧？",
       "capacity_bytes": 22,
       "source_sha256": "807a17f44b1b6945ca3aff28ef7692dea32ca7d4f6d58b0d663daba0c7eff1ff",
       "reference_zh": "“差不多该出来了吧？”"
@@ -12849,7 +12849,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［エレン］",
       "jp": "ここなら誰の邪魔も入らないわよ",
-      "zh": "",
+      "zh": "这里不会有任何人来打扰。",
       "capacity_bytes": 30,
       "source_sha256": "586c5ae85ef5703adeea5ff313b5ec3f83dab1fe08f0cb1d61364108824b1504",
       "reference_zh": "“这里不会有人打扰。”"
@@ -12860,7 +12860,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "初めまして……かな？",
-      "zh": "",
+      "zh": "初次见面……吧？",
       "capacity_bytes": 20,
       "source_sha256": "369fe1e21371500b84418e558ec7674f26995d2a4edc904315ed4aad1b14a3b3"
     },
@@ -12870,7 +12870,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "だけど、噂はかねがね聞いてるよ。アイン",
-      "zh": "",
+      "zh": "不过，你的大名我早有耳闻，Ｅｉｎ。",
       "capacity_bytes": 38,
       "source_sha256": "c8533955701f1eac220428cc66c3f9f2de7e0ea3a921e58bc43b116fda295a33"
     },
@@ -12880,7 +12880,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［エレン］",
       "jp": "あなたは？",
-      "zh": "",
+      "zh": "你是谁？",
       "capacity_bytes": 10,
       "source_sha256": "c2b457b9fd6e4755557e0c81486c4140313a5f47d6e1c3ee2ab7dd722a7a23fe"
     },
@@ -12890,7 +12890,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "サイスにはドライと呼ばれてるし#他の連中にはファントムで通ってる",
-      "zh": "",
+      "zh": "塞斯叫我Ｄｒｅｉ，#其他人则管我叫Ｐｈａｎｔｏｍ。",
       "capacity_bytes": 64,
       "source_sha256": "adcddad489200a11c7692ec68df0458ef3c6f96b9c59e5b09c2194dad53ea00e"
     },
@@ -12900,7 +12900,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［エレン］",
       "jp": "……そう……",
-      "zh": "",
+      "zh": "……这样……",
       "capacity_bytes": 12,
       "source_sha256": "ec33db9597bab6495ffde7f6dad20c4434b494742494219137eaff628fcff39a"
     },
@@ -12910,7 +12910,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［エレン］",
       "jp": "近頃のファントムは#わざわざ相手に姿を見せるの？",
-      "zh": "",
+      "zh": "如今的Ｐｈａｎｔｏｍ，#还会特意在对手面前现身？",
       "capacity_bytes": 48,
       "source_sha256": "265c9a5eb06858c1b06e878a38825e374594ac884bc88884a5d3104eeecd2241"
     },
@@ -12920,7 +12920,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "こっそり背中からバンッ、ってのは#面白味がないからね……フフッ",
-      "zh": "",
+      "zh": "偷偷摸摸从背后砰地一枪，#多没意思啊……呵呵。",
       "capacity_bytes": 62,
       "source_sha256": "8ce81ba72e2a7c0507be8dbe62eaf4cc425dfcc69d35995b73c275e450215e4f"
     },
@@ -12930,7 +12930,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "あんたと玲二を追うためだけに#あたしはインフェルノなんぞに飼われてきた",
-      "zh": "",
+      "zh": "仅仅为了追杀你和玲二，#我才屈尊被因菲尔诺收养。",
       "capacity_bytes": 70,
       "source_sha256": "3a5f612ea886ede42b6464a3c194ee068e3a9ce1023d8a6798b56672ac06afea"
     },
@@ -12940,7 +12940,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "あんたら二人を狩って#追いつめて、ブチ殺す……#2年待ったよ、この日のために",
-      "zh": "",
+      "zh": "狩猎你们两个，#把你们逼入绝境、轰杀……#为了这一天，我等了整整两年。",
       "capacity_bytes": 74,
       "source_sha256": "d29b898bb5d5c22c5de651d502bd3b523e078a06572e0b4fb55a08ca7afbc855"
     },
@@ -12950,7 +12950,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "だから、たっぷり見せてもらわないとね",
-      "zh": "",
+      "zh": "所以，我得好好看个够才行。",
       "capacity_bytes": 36,
       "source_sha256": "7140d0ab81329af4fc4f7b95f43391e690f9127b8f147bf21e4c9928c15a47d1",
       "reference_zh": "“所以，我得好好看个够才行。”"
@@ -12961,7 +12961,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "あんたらが怯えて、逃げ回るザマを",
-      "zh": "",
+      "zh": "看你们惊慌失措、四处逃窜的丑态。",
       "capacity_bytes": 32,
       "source_sha256": "6cc6f7667b4a6a0dfd6e7415a4e4d5d76ec86c58032d94f0b43038ae0168e542",
       "reference_zh": "“看你们惊慌失措、四处逃窜的丑态。”"
@@ -12972,7 +12972,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［エレン］",
       "jp": "それがあなたの、喜び？",
-      "zh": "",
+      "zh": "那就是你的快乐吗？",
       "capacity_bytes": 22,
       "source_sha256": "1a3a7108257e8a2110d0367053b1409bcb2414fd91e4ff3b2ac1202e0e24128e",
       "reference_zh": "“那就是你的快乐？”"
@@ -12983,7 +12983,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "そうだよ",
-      "zh": "",
+      "zh": "没错。",
       "capacity_bytes": 8,
       "source_sha256": "233154aca94dc003f92ebe3a4995e3b214fb1ed4742a16b852d19a02dd6eb99a"
     },
@@ -12993,7 +12993,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "あたしの顔見たときの玲二ったら、なかったよ",
-      "zh": "",
+      "zh": "玲二看到我这张脸时的表情，真是精彩极了。",
       "capacity_bytes": 42,
       "source_sha256": "56947b699bfe5d9628b8e58508062f0bd6cf1b2974c68b56472143c59adc5ee7",
       "reference_zh": "“玲二看到我这张脸时的反应，真是精彩极了。”"
@@ -13004,7 +13004,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "幽霊でも見たみたいにブルってさ",
-      "zh": "",
+      "zh": "就像见了鬼似的直发抖。",
       "capacity_bytes": 30,
       "source_sha256": "4ff72456962fdedcd4067f2ed00e002d70b9bb14d9cf480af9fd28a04f3ec2d2",
       "reference_zh": "“就像见了鬼似的，吓得直发抖。”"
@@ -13015,7 +13015,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "次は、そうだな……",
-      "zh": "",
+      "zh": "接下来，我想想……",
       "capacity_bytes": 18,
       "source_sha256": "f275c5dcb62d69d4c9acf08963e95e261d409a333a48b31397d22c44869daa60"
     },
@@ -13025,7 +13025,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "ぜひとも玲二の目の前で#あんたをブチ殺して見せたいね。アイン",
-      "zh": "",
+      "zh": "我真想当着玲二的面#把你轰杀给他看呢，Ｅｉｎ。",
       "capacity_bytes": 60,
       "source_sha256": "e6e99ed7ab795ff190f6ca68b412baf87652e5367465f42263043e9f5fafc17f"
     },
@@ -13035,7 +13035,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "玲二がどんなツラするか……見物だよ",
-      "zh": "",
+      "zh": "真想看看玲二会露出什么表情。",
       "capacity_bytes": 34,
       "source_sha256": "45c5e1ffb36893b623ab671832fe9d16bc09e77e30e8b444a9442769d5f6ce67",
       "reference_zh": "“然后看看他会露出什么表情……一定会很有趣。”"
@@ -13046,7 +13046,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［Ｎ］",
       "jp": "その場の空気が、急速に冷えてゆく",
-      "zh": "",
+      "zh": "现场的空气，骤然冷却下来。",
       "capacity_bytes": 32,
       "source_sha256": "0beb153f1e595c98eb00e4968f83b00dbd08e27f9fa3b2e8b49c0d2c0d073d54"
     },
@@ -13056,7 +13056,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［エレン］",
       "jp": "無理ね",
-      "zh": "",
+      "zh": "没用。",
       "capacity_bytes": 6,
       "source_sha256": "f6f3b7f96d720f6e383a0802764a2ed2cf4967fd347ee594e62f156c99f71bb1"
     },
@@ -13066,7 +13066,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［エレン］",
       "jp": "玲二はここにいないし#あなたが彼に会うことも、二度とない……",
-      "zh": "",
+      "zh": "玲二不在这里，#你也绝不可能再见到他了……",
       "capacity_bytes": 60,
       "source_sha256": "9a6b7ef4cec840b96923c134de8236d1363c1b84c21d08b0580c0f5e276450ae"
     },
@@ -13076,7 +13076,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［ドライ］",
       "jp": "……何でさ？",
-      "zh": "",
+      "zh": "……为什么？",
       "capacity_bytes": 12,
       "source_sha256": "643f4b47349eb2c1431ebaf740c2df12729f6be803e133e8c4d9db8ee0db057b"
     },
@@ -13086,7 +13086,7 @@
       "file": "TAK0310.bin",
       "speaker_jp": "［エレン］",
       "jp": "あなたは先に、わたしと会ったから",
-      "zh": "",
+      "zh": "因为你先遇上了我。",
       "capacity_bytes": 32,
       "source_sha256": "3b4aacb793089bd1f247cd79aa3e43c4a657b6b9a3a0683afc88901d9975b64e"
     },
@@ -13096,7 +13096,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［ドライ］",
       "jp": "へぇ……用意がいいじゃん",
-      "zh": "",
+      "zh": "呵……准备得挺周全嘛。",
       "capacity_bytes": 24,
       "source_sha256": "fe749f61ecd239bef22634096ac6a4ba8c7d5dca176b70b151c1e9154b960a3b",
       "reference_zh": "“呵……准备得倒挺周全。”"
@@ -13107,7 +13107,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［エレン］",
       "jp": "おかげさまで",
-      "zh": "",
+      "zh": "承蒙夸奖。",
       "capacity_bytes": 12,
       "source_sha256": "97e309d1e505a1942d6d95e3c8218c669ee94f2bd29eb6fb370c5fdf488aa27b"
     },
@@ -13117,7 +13117,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［ドライ］",
       "jp": "身体張って玲二を守ろうってのかい？#健気だねぇ。恋する女は？",
-      "zh": "",
+      "zh": "你是打算拼上性命保护玲二吗？#恋爱中的女人还真够感人的呢？",
       "capacity_bytes": 60,
       "source_sha256": "229662a0d5c7758d3c94072af06df1e4bf505ceb493cb71868f0014034d3be3f",
       "reference_zh": "“你是打算拼上性命保护玲二？#　恋爱中的女人还真够伟大的。”"
@@ -13128,7 +13128,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［エレン］",
       "jp": "あなたは、どうなの？",
-      "zh": "",
+      "zh": "那你又如何？",
       "capacity_bytes": 20,
       "source_sha256": "7473f5a4c738168dbed3fbadf5eb7e3bd6b5319c918d99e0e46ea714848d66cd"
     },
@@ -13138,7 +13138,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［エレン］",
       "jp": "……捨てられたこと#忘れられなかったんでしょう？#……2年間、ずっと",
-      "zh": "",
+      "zh": "……被抛弃这件事，#你一直无法忘怀吧？#整整两年，一直如此。",
       "capacity_bytes": 66,
       "source_sha256": "39b024b22e2245971aec98936bcee2000430d991478da0d498d1341e37d0d729"
     },
@@ -13148,7 +13148,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［ドライ］",
       "jp": "……何だと？",
-      "zh": "",
+      "zh": "……啥？",
       "capacity_bytes": 12,
       "source_sha256": "c9e916279f779b295a731322fb7debe6a389d06f072ac1c8fa614991c21aa73f"
     },
@@ -13158,7 +13158,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［エレン］",
       "jp": "玲二に、悔やんでほしいんでしょう？#悲しんでほしいんでしょう？",
-      "zh": "",
+      "zh": "你想让玲二后悔吧？#你想让他感到悲伤吧？",
       "capacity_bytes": 62,
       "source_sha256": "abfa151c4d3a69d949a3bc3c36721df64c21651351a1ee9e3d7537cfdd6435aa",
       "reference_zh": "“你想让玲二后悔，想让他感到悲伤，对吧？”"
@@ -13169,7 +13169,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［エレン］",
       "jp": "でも無駄よ",
-      "zh": "",
+      "zh": "但没用的。",
       "capacity_bytes": 10,
       "source_sha256": "3892623839e88928595d51a3ccfa737771e856efc90275462a4ffca8610bdfcb"
     },
@@ -13179,7 +13179,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［エレン］",
       "jp": "所詮、あなたは、ただの過去#でもあの人は、現在を生きている",
-      "zh": "",
+      "zh": "说到底，你只是过去式，#而那个人，活在当下。",
       "capacity_bytes": 58,
       "source_sha256": "56fbd16ee1edc08232531b7adb1c942ca11cbfc012bfd2df0a2d409b5627243a"
     },
@@ -13189,7 +13189,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［ドライ］",
       "jp": "知ったような口、利くじゃない……",
-      "zh": "",
+      "zh": "少一副什么都懂的口气……",
       "capacity_bytes": 32,
       "source_sha256": "c235f75219c6c9c3c4cdad2a7ff6a634de589758dc43d61503ffcc0a4299cd3d"
     },
@@ -13199,7 +13199,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［エレン］",
       "jp": "あの人は、苦しんだりしない",
-      "zh": "",
+      "zh": "那个人不会感到痛苦。",
       "capacity_bytes": 26,
       "source_sha256": "a9cdbf27e08677c7654707fcd8b24d2ac8e7888f6edc42b6566a9d38f96aa492",
       "reference_zh": "“他不会感到痛苦。”"
@@ -13210,7 +13210,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［エレン］",
       "jp": "あなたが立ち塞がるのなら#あの人は迷わず、あなたを撃つ#それで自分を責めたりはしない……",
-      "zh": "",
+      "zh": "只要你挡在他的路上，#那个人会毫不犹豫地对你开枪，#而且绝不会因此自责……",
       "capacity_bytes": 86,
       "source_sha256": "6f81a9dfbed9b68d81df0dcccf9646b49bf2c91a616ae39fe24028cc97dba9f8"
     },
@@ -13220,7 +13220,7 @@
       "file": "TAK0311.bin",
       "speaker_jp": "［エレン］",
       "jp": "笑わせないで#今さら、あなたが彼にとって何だっていうの？",
-      "zh": "",
+      "zh": "别逗我笑了。#事到如今，你对他来说算什么？",
       "capacity_bytes": 56,
       "source_sha256": "b9bbc4031b89495d621eef41023c2924f858c5d723cf3f519be5ce554ac0d619"
     },
